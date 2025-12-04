@@ -1,0 +1,302 @@
+/* Genel Sıfırlamalar ve Temel Stil */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    /* 🎨 Arka Plan Eklentisi */
+    background-color: #0d1a2a; /* Koyu Mavi/Gri Temel Renk */
+    background-image: url('images/arka-plan-desen.jpg'); /* Varsayılan görsel yolunuzu güncelleyin */
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #f39c12; /* Canlı Turuncu Başlık Rengi */
+    font-size: 2.2em;
+}
+
+/* Header */
+.main-header {
+    background: rgba(44, 62, 80, 0.95); /* Yarı şeffaf koyu renk */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #e74c3c; /* Dynamos Kırmızı */
+    font-size: 1.8em;
+}
+
+/* CTA Butonları */
+.cta-button {
+    display: inline-block;
+    background: #e74c3c; 
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(231, 76, 60, 0.4);
+}
+
+.cta-button:hover {
+    background: #c0392b;
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 80px 0;
+    text-align: center;
+    color: #ecf0f1; /* Açık renk metin */
+}
+
+.hero-section p {
+    color: #bdc3c7;
+    font-size: 1.1em;
+}
+
+/* 🚨 Sınırlı Stok Bildirimi Stili */
+.stock-warning {
+    background: #c0392b;
+    color: #fff;
+    padding: 10px;
+    margin: 20px auto;
+    border-radius: 5px;
+    font-size: 1.3em;
+    font-weight: bold;
+    max-width: 400px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.05); opacity: 0.9; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.product-info {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.product-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.price-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    margin-right: 10px;
+    font-size: 1.2em;
+    display: block;
+}
+
+.new-price {
+    color: #2ecc71; /* Yeşil İndirim */
+    font-size: 2.8em;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Features Section */
+.features-section {
+    padding: 60px 0;
+    background: rgba(255, 255, 255, 0.9); /* Yarı şeffaf beyaz */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.feature-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.feature-item {
+    flex-basis: calc(33% - 30px);
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+    transition: transform 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.icon-placeholder {
+    font-size: 2.5em;
+    color: #e74c3c;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Testimonials Section - Güncellendi */
+.testimonials-section {
+    background: rgba(241, 196, 15, 0.9);
+    padding: 60px 0;
+    color: #333;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.testimonial-box {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.testimonial-box p {
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.testimonial-box span {
+    display: block;
+    text-align: right;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+/* ⭐️ Yıldız Puanlama Stili */
+.rating {
+    color: #f1c40f; /* Sarı Yıldız Rengi */
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+/* Order Form Section */
+.order-section {
+    padding: 60px 0;
+    background: rgba(52, 73, 94, 0.9); /* Koyu Arka Plan */
+    color: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.order-section h2 {
+    color: #fff;
+}
+
+.order-section form {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.order-section input[type="text"],
+.order-section input[type="tel"],
+.order-section input[type="email"],
+.order-section textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    color: #333;
+}
+
+.submit-button {
+    width: 100%;
+}
+
+.disclaimer {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #bdc3c7;
+}
+
+/* Footer */
+.main-footer {
+    background: #2c3e50;
+    color: #fff;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+.main-footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #bdc3c7;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 768px) {
+    .testimonial-grid {
+        grid-template-columns: 1fr; /* Tek sütun */
+    }
+    .feature-item {
+        flex-basis: calc(50% - 30px);
+    }
+    .main-footer .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .feature-item {
+        flex-basis: 100%; 
+    }
+}
